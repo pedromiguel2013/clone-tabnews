@@ -11,8 +11,6 @@ function Home() {
         color: "#ffffff",
       }}
     >
-        }
-      >
         <Image
           src={Foto}
           alt="Foto"
