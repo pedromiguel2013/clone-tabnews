@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Image from "next/image";
-import Foto from "282 Sem Título_20261126160647.png";
+import Foto from "../public/282 Sem Título_20261126160647.png";
 
 function Home() {
   return (
