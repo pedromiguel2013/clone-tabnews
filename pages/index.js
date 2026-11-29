@@ -3,7 +3,6 @@ import Image from "next/image";
 import Foto from "282 Sem Título_20261126160647.png";
 
 function Home() {
-
   return (
     <main
       style={{
