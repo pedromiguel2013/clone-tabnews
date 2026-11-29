@@ -1,6 +1,5 @@
 import { useState } from "react";
 import Image from "next/image";
-import Foto from "../public/282 Sem Título_20261126160647.png";
 
 function Home() {
   return (
@@ -12,7 +11,7 @@ function Home() {
       }}
     >
         <Image
-          src={Foto}
+          src="/logo.png"
           alt="Foto"
           placeholder="blur"
           width={100}
