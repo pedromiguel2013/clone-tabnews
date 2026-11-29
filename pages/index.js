@@ -129,7 +129,6 @@ function Home() {
             Mais canais em breve
           </div>
         </h1>
-      </button>
     </main>
   );
 }
