@@ -6,7 +6,7 @@ function Home() {
     <main
       style={{
         minHeight: "100vh",
-        background: "radial-gradient(circle at top, #1e3a8a, #090d16)",
+        background: "radial-gradient(circle at top, #d49d00, #705400)",
         color: "#ffffff",
       }}
     >
